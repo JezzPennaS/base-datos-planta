@@ -1,0 +1,4 @@
+turno_id,nombre,hora_inicio,hora_fin,minutos_planeados
+T1,Matutino,06:00,14:00,480
+T2,Vespertino,14:00,22:00,480
+T3,Nocturno,22:00,06:00,480

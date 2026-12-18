@@ -1,0 +1,11 @@
+maquina_id,nombre,linea,tipo,fecha_instalacion
+M01,Prensa 1,L1,Prensa,2019-03-15
+M02,Prensa 2,L1,Prensa,2019-03-15
+M03,Soldadora 1,L1,Soldadora,2020-07-01
+M04,Inyectora 1,L2,Inyectora,2016-05-20
+M05,Inyectora 2,L2,Inyectora,2021-02-10
+M06,Robot de ensamble 1,L2,Robot,2022-09-05
+M07,Horno de curado,L3,Horno,2018-11-12
+M08,Cabina de pintura,L3,Pintura,2018-11-12
+M09,Robot de ensamble 2,L3,Robot,2023-01-20
+M10,Estación de inspección,L3,Inspección,2023-01-20
